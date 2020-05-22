@@ -3,6 +3,8 @@
 打开HMCL启动器，点击右下角的**小三角**选择游戏版本（如选择1.15.2），点击**启动游戏**
 ![7](https://github.com/DWenZo/MCwiki/raw/master/assert/7.jpg)
 
+以后直接点击**启动游戏**即可
+
 ### 多人游戏
 Minecraft主菜单
 ![8](https://github.com/DWenZo/MCwiki/raw/master/assert/8.jpg)
