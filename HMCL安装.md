@@ -4,7 +4,7 @@
 
 ### HMCL下载
 
-[HMCL-3.2.149.exe]()
+[HMCL-3.2.149.exe](https://github.com/DWenZo/MCwiki/raw/master/lib/HMCL-3.2.149.exe)
 
 [HMCL官网地址](https://hmcl.huangyuhui.net/)
 
