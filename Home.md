@@ -16,6 +16,6 @@ Welcome to the MCwiki!
 
 [Install MOD, fabric](https://github.com/DWenZo/MCwiki/wiki/mod%E5%AE%89%E8%A3%85-fabric)
 
-[Install optifine]()
+[Install optifine](https://github.com/DWenZo/MCwiki/wiki/optifine%E5%AE%89%E8%A3%85)
 
 [Install SHADERS]()
