@@ -9,3 +9,5 @@ Welcome to the MCwiki!
 [Install Minecraft](https://github.com/DWenZo/MCwiki/wiki/Minecraft-%E5%AE%89%E8%A3%85)
 
 [Play Minecraft](https://github.com/DWenZo/MCwiki/wiki/%E7%95%85%E7%8E%A9Minecraft)
+
+[Q&A](https://github.com/DWenZo/MCwiki/wiki/Q&A)
