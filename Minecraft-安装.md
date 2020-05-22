@@ -36,4 +36,6 @@
 
 **高级设置**：无需设置
 
+[下一篇，畅玩Minecraft](https://github.com/DWenZo/MCwiki/wiki/%E7%95%85%E7%8E%A9Minecraft)
 
+[上一篇，HMCL安装](https://github.com/DWenZo/MCwiki/wiki/HMCL%E5%AE%89%E8%A3%85)
