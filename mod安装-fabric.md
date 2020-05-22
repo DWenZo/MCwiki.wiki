@@ -7,15 +7,15 @@ Fabric是一个mod加载器，与Forge、Rift等加载器一样，在使用mod�
 
 ### Fabric安装
 **安装Fabric前请确保您使用的是纯净版客户端，非纯净版不保证安装成功**  
-1.打开下载下来的fabric-installer-<版本号>\.exe  
+1.打开下载下来的fabric-installer-<版本号>.exe  
 2.默认为客户端安装界面，不用选  
 3.选择您的游戏版本  
 4.选择加载器版本，一般不用管  
-5.安装位置选择到您的客户端**\.minecraft**文件夹  
+5.安装位置选择到您的客户端.minecraft文件夹  
 6.点击安装，等待即可
 
 ### mod安装
-安装完Fabric后，在您游戏客户端的**\.minecraft**目录内，应该有**mods**文件夹，若没有请手动创建  
+安装完Fabric后，在您游戏客户端的.minecraft目录内，应该有**mods**文件夹，若没有请手动创建  
 将下载的mod文件（一般为jar文件）放进**mods**文件夹内即可
  
 ### Fabric与Optifine兼容处理
