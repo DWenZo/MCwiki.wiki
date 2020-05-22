@@ -17,7 +17,7 @@ Fabric是一个mod加载器，与Forge、Rift等加载器一样，在使用mod�
 ### mod安装
 安装完Fabric后，在您游戏客户端的**\.minecraft**目录内，应该有**mods**文件夹，若没有请手动创建  
 将下载的mod文件（一般为jar文件）放进**mods**文件夹内即可
-
+ 
 ### Fabric与Optifine兼容处理
 **已经打过Fabric加载器的客户端，不可以直接打Optifine**  
 1.下载对应游戏版本的[fabric-api](https://minecraft.curseforge.com/projects/fabric/files)，放入**mods**文件夹  
