@@ -15,4 +15,5 @@
 **推荐**新建一个文件夹存放HMCL和Minecraft资源。
 
 [下一篇，Minecraft安装](https://github.com/DWenZo/MCwiki/wiki/Minecraft-%E5%AE%89%E8%A3%85)
+
 [上一篇，Java安装](https://github.com/DWenZo/MCwiki/wiki/Java%E5%AE%89%E8%A3%85)
