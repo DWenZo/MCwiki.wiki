@@ -6,14 +6,19 @@
 ![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/1.jpg)
 
 点击面板左侧**游戏列表**
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/2.jpg)
 
 点击**安装新游戏版本**
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/3.jpg)
 
 选择需要安装的Minecraft版本（如选择最新的1.15.2）
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/4.jpg)
 
 点击**安装**即可开始下载Minecraft并自动安装
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/5.jpg)
 
 安装成功后**目录结构**
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/6.jpg)
 
 ### 全局游戏设置
 
