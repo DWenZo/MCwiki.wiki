@@ -14,4 +14,4 @@ Minecraft国际服（即Java版）由Java编写而成，运行游戏需要电脑
 ### Java安装
 点就行了
 
-[下一篇，HMCL]
+[下一篇，HMCL安装](https://github.com/DWenZo/MCwiki/wiki/HMCL%E5%AE%89%E8%A3%85)
