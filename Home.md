@@ -10,7 +10,7 @@ Welcome to the MCwiki!
 
 [Play Minecraft](https://github.com/DWenZo/MCwiki/wiki/%E7%95%85%E7%8E%A9Minecraft)
 
-[Q&A](https://github.com/DWenZo/MCwiki/wiki/Q&A)
+[FAQ](https://github.com/DWenZo/MCwiki/wiki/FAQ)
 
 ## MORE
 
