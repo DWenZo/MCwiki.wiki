@@ -3,6 +3,7 @@
 打开HMCL启动器
 
 输入用户名
+![inputusername](https://github.com/DWenZo/MCwiki/raw/master/assert/1.jpg)
 
 点击面板左侧**游戏列表**
 
