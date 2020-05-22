@@ -3,7 +3,10 @@ MOD(Modification)，即**模组**，也称**游戏模组**，是游戏的一种�
 
 ### fabric
 Fabric is a lightweight, experimental modding toolchain for Minecraft.
-#### design
+
+#### fabric下载
+
+#### fabric安装
 
 
 [fabric官网](https://fabricmc.net/)
