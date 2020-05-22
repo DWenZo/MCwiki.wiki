@@ -18,4 +18,4 @@ Welcome to the MCwiki!
 
 [Install optifine](https://github.com/DWenZo/MCwiki/wiki/optifine%E5%AE%89%E8%A3%85)
 
-[Install SHADERS]()
+[Install SHADERS](https://github.com/DWenZo/MCwiki/wiki/%E5%85%89%E5%BD%B1%E5%AE%89%E8%A3%85)
