@@ -1,1 +1,1 @@
-### [Minecraft官网](minecraft.net)
+### [Minecraft官网](https://www.minecraft.net/)
